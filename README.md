@@ -8,11 +8,18 @@
 </p>
 
 ---
+[![arXiv](https://img.shields.io/badge/arXiv-2602.05126-b31b1b.svg)](https://doi.org/10.48550/arXiv.2602.05126)
+
+## Paper
+**CLEAR-HPV: Interpretable Concept Discovery for HPV-Associated Morphology in Whole-Slide Histology**  
+Weiyi Qin, Yingci Liu-Swetz, Shiwei Tan, Hao Wang
+
+📄 Paper: https://doi.org/10.48550/arXiv.2602.05126
 
 ## Overview
 
 **CLEAR-HPV** is a concept-level interpretability framework for attention-based multiple instance learning (MIL) models applied to HPV-associated whole-slide histopathology.  
-The method discovers **unsupervised, morphologically coherent concepts** in the attention-structured latent space of MIL models and represents each slide using compact **concept-fraction vectors**, enabling both high predictive performance and biological interpretability.
+The method discovers **unsupervised, morphologically coherent concepts** in the attention-structured latent space of MIL models and represents each slide using compact **concept-fraction vectors**, enabling both high predictive performance and biological interpretability. 
 
 CLEAR-HPV is **annotation-free**, model-agnostic, and compatible with common MIL backbones such as CLAM, ABMIL, and TransMIL.
 

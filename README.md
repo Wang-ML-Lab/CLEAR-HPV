@@ -11,10 +11,13 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2602.05126-b31b1b.svg)](https://doi.org/10.48550/arXiv.2602.05126)
 
 ## Paper
-**CLEAR-HPV: Interpretable Concept Discovery for HPV-Associated Morphology in Whole-Slide Histology**  
-Weiyi Qin, Yingci Liu-Swetz, Shiwei Tan, Hao Wang
 
-📄 Paper: https://doi.org/10.48550/arXiv.2602.05126
+**CLEAR-HPV: Interpretable concept discovery for human-papillomavirus-associated morphology in whole-slide histology**  
+Weiyi Qin, Yingci Liu-Swetz, Shiwei Tan, and Hao Wang  
+*Patterns*, 2026. Accepted.
+
+📄 Published paper: https://doi.org/10.1016/j.patter.2026.101588  
+📝 arXiv preprint: https://doi.org/10.48550/arXiv.2602.05126
 
 ## Overview
 
@@ -201,3 +204,33 @@ To make everything easier, we provide a simple notebook to showcase our CLEAR-HP
 This notebook is intended for qualitative inspection and does not require running the full training pipeline.
 
 ---
+
+## Reference
+
+**CLEAR-HPV: Interpretable concept discovery for human-papillomavirus-associated morphology in whole-slide histology**  
+
+Weiyi Qin, Yingci Liu-Swetz, Shiwei Tan, and Hao Wang  
+
+*Patterns*, 2026.  
+
+DOI: [10.1016/j.patter.2026.101588](https://doi.org/10.1016/j.patter.2026.101588)
+
+```bibtex
+
+@article{qin2026clearhpv,
+
+  title   = {CLEAR-HPV: Interpretable concept discovery for human-papillomavirus-associated morphology in whole-slide histology},
+
+  author  = {Qin, Weiyi and Liu-Swetz, Yingci and Tan, Shiwei and Wang, Hao},
+
+  journal = {Patterns},
+
+  year    = {2026},
+
+  doi     = {10.1016/j.patter.2026.101588},
+
+  url     = {https://doi.org/10.1016/j.patter.2026.101588},
+
+  publisher = {Elsevier}
+
+}
